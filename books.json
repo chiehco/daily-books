@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "地震100問：最強圖解X超酷實驗 破解一百個不可思議的地科祕密",
+    "author": "潘昌志（馬國鳳總監修，陳彥伶繪）",
+    "publisher": "親子天下",
+    "year": 2020,
+    "isbn": "9789575035723",
+    "category": "地科",
+    "summary": "以臺灣的地震經驗為起點，用問答、插圖及照片說明板塊運動、斷層、地震波、觀測與防災。",
+    "article": "2020年繁體中文版，定價500元。適合國中生自主閱讀，高中生可用於地科入門、觀念複習及防災專題；閱讀難度低至中，不需大學先備知識。原始讀者偏兒童與青少年，高中館藏宜定位為易讀入門書而非進階專書。2026-12-02查閱：三民當日ISBN搜尋頁顯示紙本庫存2本、450元；瑞成較早頁面列缺貨，親子天下官方較早索引列395元，但官網動態內容未能重新核實庫存；誠品較早索引列450元及購買選項，現況未核實。建議優先收，原因為已有低庫存及缺貨訊號，但未證實停售或絕版。電子書ISBN 9789575036003，琅琅悅讀列有試閱。未查得新版。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-02三民當日查核；其餘紙本通路為較早頁面，庫存待確認",
+    "sources": [
+      {
+        "label": "三民｜ISBN搜尋及庫存",
+        "url": "https://www.sanmin.com.tw/search?ct=ISBN&ls=SD&qu=9789575035723"
+      },
+      {
+        "label": "親子天下｜官方書店",
+        "url": "https://shopping.parenting.com.tw/SalePage/Index/9310117"
+      },
+      {
+        "label": "瑞成｜紙本缺貨（較早紀錄）",
+        "url": "https://www.theregentstore.com/main.php?fid=04&page_name=product_detail&prod_id=187591"
+      },
+      {
+        "label": "誠品｜書目",
+        "url": "https://www.eslite.com/product/1003276712839821"
+      },
+      {
+        "label": "BOOK WALKER｜電子書書目",
+        "url": "https://www.bookwalker.com.tw/product/86932"
+      },
+      {
+        "label": "琅琅悅讀｜電子書試閱",
+        "url": "https://reading.udn.com/ebook/store/store_product.do?pid=18786"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "威尼斯共和國：稱霸地中海的海上商業帝國千年史（2025全新改版）",
     "author": "湯瑪士．麥登（Thomas F. Madden）",
