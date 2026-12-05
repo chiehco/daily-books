@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "遊戲化實戰全書：遊戲化大師教你把工作、教學、健身、行銷、產品設計……變遊戲，愈好玩就愈有吸引力！",
+    "author": "周郁凱（Yu-kai Chou）",
+    "publisher": "商業周刊",
+    "year": 2017,
+    "isbn": "9789869468084",
+    "category": "遊戲設計",
+    "summary": "以八角框架分析參與動機，探討如何透過有意義的目標、創造力、自主選擇及回饋改善教育與產品體驗。",
+    "article": "繁體中文版2017年6月1日初版，王鼎鈞譯，平裝400頁，定價480元。適合高中生與成人，閱讀難度中等，無須程式設計基礎。適合教育遊戲化、產品設計、學習工具及使用者體驗專題。重點不是單純增加點數或徽章，而是理解參與者的需求、選擇與回饋；八角框架屬設計分析工具，不宜視為普遍有效的心理學定律。應以自主、可退出及真實學習成效為原則，避免操弄。2026-12-05查閱：三民作者搜尋索引（約三日前抓取）列庫存1本，商品頁較早快照亦列1本；商周官方店近期快照仍有購物車，博客來近期快照列紙本及電子書，兩者即時庫存未核實。出版逾九年，建議優先收，未見正式絕版證據。師大附中館藏書目注明2025年印刷，表示至少曾有後續印刷，非新版。未查得同書新版。琅琅悅讀列繁中EPUB及試閱，未確認獨立電子書ISBN。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-05查閱；三民搜尋索引約三日前抓取，官方店及博客來約一週前快照；即時庫存待核",
+    "sources": [
+      {
+        "label": "三民｜紙本書目及試閱",
+        "url": "https://www.sanmin.com.tw/product/index/006315654"
+      },
+      {
+        "label": "三民｜近期庫存索引",
+        "url": "https://www.sanmin.com.tw/search?au=%E5%91%A8%E9%83%81%E5%87%B1"
+      },
+      {
+        "label": "商周官方｜紙本及試閱",
+        "url": "https://www.businessweekly.com.tw/bookshop/book/product?ProdNo=PROD000008463"
+      },
+      {
+        "label": "博客來｜紙本",
+        "url": "https://www.books.com.tw/products/0010753821"
+      },
+      {
+        "label": "琅琅悅讀｜電子書及試閱",
+        "url": "https://reading.udn.com/ebook/store/store_product.do?pid=8172"
+      },
+      {
+        "label": "師大附中｜館藏及印刷紀錄",
+        "url": "https://libnew.hs.ntnu.edu.tw/NewWebpac3/content.cfm?current_page=1&id=M000729127&list_num=10&uuid="
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "元素週期表：複雜宇宙的簡潔圖表",
     "author": "艾瑞克．希瑞（Eric R. Scerri）",
