@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "工作者的AI共智模式：讓AI成為第二專長，加速專業升級，重塑競爭優勢",
+    "author": "伊森・莫里克（Ethan Mollick）",
+    "publisher": "天下雜誌",
+    "year": 2026,
+    "isbn": "9786267713662",
+    "category": "AI／科技工具",
+    "summary": "從實務案例認識生成式AI的能力邊界、任務分工、人工查核及學習協作，建立不依賴特定工具的人機協作方法。",
+    "article": "繁體中文初版2026年3月12日出版，許恬寧譯，出版社標示304頁，定價500元，電子書ISBN 9786267713686。適合高中生、成人及教育工作者，閱讀難度中等，不需程式設計背景；可用於AI素養、校務流程及自主學習。重點是辨認AI能力不均的現象、拆分任務、保留人類判斷與查核；具體工具案例可能隨版本更新而過時。中文版增收前言及後記，包含AI代理議題。2026-12-08查閱：天瓏當日抓取顯示可立即出貨、庫存少於4本，425元；博客來三天前抓取紙本395元，列有電子書；三民四週前抓取顯示庫存4本、395元；瑞成兩個月前抓取顯示庫存1本。多通路仍列售，出版不足一年；雖個別庫存偏低，無充分供應縮減或絕版證據，列一般採購並觀察。出版社當日頁面列紙本與電子書、提供相關書摘；未核實出版社實際庫存或各通路即時結帳。",
+    "priority": "一般採購",
+    "stock_checked": true,
+    "review_level": "2026-12-08查閱；出版社及天瓏當日抓取，博客來3日前、三民4週前、瑞成2月前；實際庫存以通路為準",
+    "sources": [
+      {
+        "label": "天下雜誌｜正式書目、版本及書摘",
+        "url": "https://books.cw.com.tw/book/1008"
+      },
+      {
+        "label": "國家圖書館ISBN書目",
+        "url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1150115%2A0072&TB_iframe=true&height=480&width=780"
+      },
+      {
+        "label": "天瓏｜紙本現貨",
+        "url": "https://www.tenlong.com.tw/products/9786267713662"
+      },
+      {
+        "label": "博客來｜紙本",
+        "url": "https://www.books.com.tw/products/0011046448"
+      },
+      {
+        "label": "三民｜紙本與試閱",
+        "url": "https://www.sanmin.com.tw/product/index/015262741"
+      },
+      {
+        "label": "瑞成｜紙本",
+        "url": "https://www.theregentstore.com/main.php?fid=04&page_name=product_detail&prod_id=214813"
+      },
+      {
+        "label": "博客來｜電子書",
+        "url": "https://www.books.com.tw/products/E050320055"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "身體：給擁有者的說明書",
     "author": "比爾・布萊森（Bill Bryson）",
