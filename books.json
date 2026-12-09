@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "哲學的40堂公開課：從「提問的人」蘇格拉底到電腦之父圖靈，與大師一起漫步的哲學小旅程",
+    "author": "奈傑爾．沃伯頓（Nigel Warburton）",
+    "publisher": "漫遊者文化",
+    "year": 2025,
+    "isbn": "9786264091602",
+    "category": "心理／哲學",
+    "summary": "以40篇短章介紹西方哲學的發展，從思想家的生活與論證理解知識、道德、公平正義、語言及機器智慧等問題。",
+    "article": "繁體中文二版2025年11月10日出版，吳妍儀譯，平裝336頁，定價460元；國圖ISBN與出版社相符。適合國三有興趣的學生、高中生及成人，閱讀難度中等，無需哲學先備知識。以歷史與人物敘事帶出哲學論證，適合高中公民、生命教育、思辨閱讀與讀書會。內容以西方哲學為主，不能取代全球哲學史。2026-12-09查閱公開資料：三民兩週前抓取庫存3本、414元；博客來5日前抓取紙本363元及電子書283元，未顯示可核實現貨；紀伊國屋兩個月前紀錄台北微風與中港店有貨、高雄店缺貨；讀冊兩個月前紀錄3本，重新開啟失敗。2014年舊版ISBN 9789865671099 已由出版社標示絕版，2025年二版仍列售；因個別通路低庫存，列建議優先收（輕度警訊），不代表新版即將絕版。電子書2025年12月8日出版，ISBN 9786264091596，出版社列EPUB；三民與博客來提供合法文字試閱。未核實即時庫存、出版社實際庫存或結帳。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-09查閱；三民2週前、博客來及出版社新版頁5日前、紀伊國屋與讀冊2個月前抓取；即時庫存待確認；舊版絕版不等於新版絕版",
+    "sources": [
+      {
+        "label": "大雁出版基地｜新版官方書目",
+        "url": "https://www.acornbooks.com.tw/book_detail/4606"
+      },
+      {
+        "label": "國家圖書館｜二版ISBN書目",
+        "url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141009%2A0195&TB_iframe=true&height=480&width=780"
+      },
+      {
+        "label": "三民｜紙本及書摘",
+        "url": "https://www.sanmin.com.tw/product/index/014964031"
+      },
+      {
+        "label": "博客來｜紙本、電子書與試閱",
+        "url": "https://www.books.com.tw/products/0011036695?loc=P_0004_038"
+      },
+      {
+        "label": "紀伊國屋｜門市庫存參考",
+        "url": "https://kinokuniya.com.tw/products/9786264091602"
+      },
+      {
+        "label": "讀冊｜新版紙本（較早紀錄）",
+        "url": "https://www.taaze.tw/products/11101076751.html"
+      },
+      {
+        "label": "出版社｜2014年舊版絕版",
+        "url": "https://mail.sunrisepress.com.tw/book.php?book_sn=1143"
+      },
+      {
+        "label": "出版社｜新版電子書",
+        "url": "https://www.andbooks.com.tw/book.php?book_ebook=2&book_sn=4606"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "工作者的AI共智模式：讓AI成為第二專長，加速專業升級，重塑競爭優勢",
     "author": "伊森・莫里克（Ethan Mollick）",
