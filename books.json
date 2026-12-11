@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "學習的26種方法：啟發孩子更好懂的史丹佛基礎教育指南",
+    "author": "丹尼爾．施瓦茨（Daniel L. Schwartz）、潔西卡．曾（Jessica M. Tsang）、克莉絲汀．布萊爾（Kristen P. Blair）",
+    "publisher": "大寫出版",
+    "year": 2026,
+    "isbn": "9786267676974",
+    "category": "教育",
+    "summary": "以26種學習策略串聯認知心理與教學研究，介紹類比、對比案例、回饋、自我解釋及其他學習機制的適用條件與限制。",
+    "article": "繁體中文三版，出版社記載2026年9月14日，薛浩然譯，平裝520頁，定價650元。各章以原理、研究、應用與限制為主，適合教師、家長、有興趣的高中生及學習工具設計者選章閱讀；難度中等至中高，篇幅較長但無須教育學先備知識。可用於自主學習、教師研習及教材設計。2026-12-11查核：誠品昨日抓取可直接購買，513元，未顯示庫存數；三民商品頁上月抓取庫存10本，分類頁三週前抓取庫存3本，兩者非即時庫存；博客來近期列售513元，出版社專區約四週前可放入購物車。2018年初版ISBN 9789865695941讀冊標示絕版，2023年二版ISBN 9786267293126由出版社標示絕版。2026年三版仍有多通路列售，尚無充分供應縮減證據，列一般採購，館藏宜選三版。電子書ISBN 9786267676950，琅琅悅讀有試閱；HyRead有館藏紀錄。",
+    "priority": "一般採購",
+    "stock_checked": true,
+    "review_level": "2026-12-11公開頁面查核：誠品昨日抓取、三民商品及分類頁為較早快照，庫存未即時核實；出版社及通路紙本ISBN一致，電子書ISBN與HyRead交叉核對，國圖書目未獨立核實，未實際結帳。",
+    "sources": [
+      {
+        "label": "大雁｜三版官方書介",
+        "url": "https://www.andbooks.com.tw/book.php?book_sn=5087"
+      },
+      {
+        "label": "誠品｜三版紙本",
+        "url": "https://www.eslite.com/product/10012117772683220760008"
+      },
+      {
+        "label": "三民｜三版紙本",
+        "url": "https://www.sanmin.com.tw/product/index/015783371"
+      },
+      {
+        "label": "三民｜分類頁較早庫存",
+        "url": "https://www.sanmin.com.tw/product/scheme/?id=521.1&pi=1&vs=list"
+      },
+      {
+        "label": "博客來｜三版及試閱",
+        "url": "https://www.books.com.tw/products/0011062604"
+      },
+      {
+        "label": "大雁｜二版絕版紀錄",
+        "url": "https://www.andbooks.com.tw/book.php?book_sn=3535"
+      },
+      {
+        "label": "讀冊｜初版絕版紀錄",
+        "url": "https://www.taaze.tw/products/11100836586.html"
+      },
+      {
+        "label": "琅琅悅讀｜電子書與試閱",
+        "url": "https://reading.udn.com/ebook/store/store_product.do?pid=173999"
+      },
+      {
+        "label": "HyRead｜嘉義市圖電子館藏",
+        "url": "https://cabcygov.ebook.hyread.com.tw/bookDetail.jsp?id=516355"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "物理奇遇記：湯普金斯先生的相對論及量子力學之旅",
     "author": "喬治．加莫夫（George Gamow）、史坦納德（Russell Stannard）",
