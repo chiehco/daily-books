@@ -92,6 +92,150 @@
     ]
   },
   {
+    "date": "2026-12-17",
+    "title": "圖解 元素生活百科：地球、人體、食物、科技產品，原來世界上的一切都是元素組成！",
+    "author": "澄田夢久",
+    "publisher": "晨星出版",
+    "year": 2026,
+    "isbn": "9786264204323",
+    "category": "化學",
+    "summary": "從食物、岩石、人體與手機找出元素，把週期表連回日常生活。",
+    "article": "野村義宏監修，盧宛瑜譯。適合國二、國三入門，以及高中基礎複習；對已熟悉高中化學的讀者較淺。可搭配台灣化學學會的免費教學資源；另有固定版面電子書。",
+    "priority": "一般採購",
+    "stock_checked": false,
+    "review_level": "2026-12-17 原推薦補登；未重新核對即時庫存。",
+    "sources": [
+      {
+        "label": "三民｜紙本書目",
+        "url": "https://www.sanmin.com.tw/product/index/015588535"
+      },
+      {
+        "label": "台灣化學學會｜週期表資源",
+        "url": "https://chemistry.org.tw/periodic-table.php"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "創造文明的人：席德・梅爾回憶錄——將6000年人類文明史裝進電玩裡的傳奇遊戲設計大師",
+    "author": "席德・梅爾（Sid Meier）、珍妮佛．李．努南",
+    "publisher": "八旗文化",
+    "year": 2021,
+    "isbn": "9789860763393",
+    "category": "遊戲設計",
+    "summary": "《文明帝國》設計者用產業故事解釋原型、取捨，以及如何讓玩家做出有意思的選擇。",
+    "article": "許恬寧譯。適合高中生和成人，不必會寫程式或玩過《文明帝國》。可從開發者的失敗與改動看簡單規則如何互相影響。原推薦記有紙本低庫存訊號，並非正式絕版；另有電子書。",
+    "priority": "建議優先收",
+    "stock_checked": false,
+    "review_level": "2026-12-16 原推薦補登；未重新核對即時庫存。",
+    "sources": [
+      {
+        "label": "天瓏｜紙本書目",
+        "url": "https://www.tenlong.com.tw/products/9789860763393"
+      },
+      {
+        "label": "臺北市立圖書館｜電子館藏",
+        "url": "https://tpml.ebook.hyread.com.tw/bookDetail.jsp?id=267711"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "磐石紀事：追蹤46億年的地球故事",
+    "author": "貝鳶業如（Marcia Bjornerud）",
+    "publisher": "貓頭鷹出版",
+    "year": 2020,
+    "isbn": "9789862624494",
+    "category": "地科",
+    "summary": "把岩石當成地球的檔案，從岩層、板塊運動與氣候痕跡讀出地球演化史。",
+    "article": "若到瓜譯，2020 年三版，舊版書名之一為《地球用岩石寫日記》。適合高中自然組與成人；國中有興趣可選讀。原推薦記有紙本缺貨或調貨訊號，但未證實出版社停售。電子書各平台供應與授權期限各自獨立。",
+    "priority": "建議優先收",
+    "stock_checked": false,
+    "review_level": "2026-12-15 原推薦補登；未重新核對即時庫存。",
+    "sources": [
+      {
+        "label": "城邦｜出版社書介",
+        "url": "https://www.cite.com.tw/book?id=86739"
+      },
+      {
+        "label": "HyRead｜電子書與試閱",
+        "url": "https://ebook.hyread.com.tw/bookDetail.jsp?id=232001"
+      },
+      {
+        "label": "博客來｜電子書",
+        "url": "https://www.books.com.tw/products/E050084595"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "公民不盲從：生而為人，如何有尊嚴地活著（新版）",
+    "author": "法律白話文運動",
+    "publisher": "麥田出版",
+    "year": 2026,
+    "isbn": "9786264560238",
+    "category": "法律",
+    "summary": "以《世界人權宣言》為架構，用臺灣與國際案例練習看懂權利衝突。",
+    "article": "李柏翰編，2026 年二版。適合高中公民課、讀書會及人權議題書展，無須法律先備。讀到涉及現行法規的案例，應另外核對最新規定。另有電子書（ISBN 9786264560221）。",
+    "priority": "一般採購",
+    "stock_checked": false,
+    "review_level": "2026-12-14 原推薦補登；未重新核對即時庫存。",
+    "sources": [
+      {
+        "label": "城邦｜出版社書介",
+        "url": "https://www.cite.com.tw/book?id=107604"
+      },
+      {
+        "label": "臺北市立圖書館｜電子書與試閱",
+        "url": "https://tpml.ebook.hyread.com.tw/bookDetail.jsp?id=499014"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "樹的祕密生命",
+    "author": "彼得．渥雷本（Peter Wohlleben）",
+    "publisher": "商周出版",
+    "year": 2016,
+    "isbn": "9789864770106",
+    "category": "生物",
+    "summary": "從森林管理者的觀察，認識樹木生存策略、根系與真菌，以及森林中的競爭和共生。",
+    "article": "適合國高中生與成人，可從校園植物觀察延伸至森林生態。涉及樹木互助網絡的擬人說法，宜與實驗證據分開讀。原推薦記有部分通路售完，另有電子版；同作者的《山毛櫸生命誌》不是新版。",
+    "priority": "建議優先收",
+    "stock_checked": false,
+    "review_level": "2026-12-13 原推薦補登；未重新核對即時庫存。",
+    "sources": [
+      {
+        "label": "城邦｜出版社書介",
+        "url": "https://www.cite.com.tw/book?id=67583"
+      },
+      {
+        "label": "讀冊｜電子書試閱",
+        "url": "https://www.taaze.tw/products/14100017350.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "明人的率性生活：明朝生活很有事",
+    "author": "袁燦興",
+    "publisher": "海鴿文化",
+    "year": 2023,
+    "isbn": "9789863924852",
+    "category": "歷史",
+    "summary": "從飲食、衣著、娛樂與出版看明代日常，補上政治史少談的庶民生活。",
+    "article": "修訂二版。建陽書坊的小說出版尤其適合做閱讀史與文化史專題。適合高中生與成人；做歷史考據時應分辨案例年代，不能把明代中後期材料直接套入早年。原推薦記有低庫存訊號，並非正式絕版。",
+    "priority": "建議優先收",
+    "stock_checked": false,
+    "review_level": "2026-12-12 原推薦補登；未重新核對即時庫存。",
+    "sources": [
+      {
+        "label": "三民｜書目、目錄與書摘",
+        "url": "https://www.sanmin.com.tw/product/index/011760377"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "學習的26種方法：啟發孩子更好懂的史丹佛基礎教育指南",
     "author": "丹尼爾．施瓦茨（Daniel L. Schwartz）、潔西卡．曾（Jessica M. Tsang）、克莉絲汀．布萊爾（Kristen P. Blair）",
