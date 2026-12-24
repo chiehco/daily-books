@@ -1253,7 +1253,13 @@
     "summary": "以案例拆解玩家體驗。",
     "priority": "值得收",
     "stock_checked": false,
-    "review_level": "歷史摘要，書目與供應待重新核對"
+    "review_level": "歷史摘要，書目與供應待重新核對",
+    "sources": [
+      {
+        "label": "臺北市立圖書館 HyRead｜電子書與部分試閱（計次借閱依登入）",
+        "url": "https://tpml.ebook.hyread.com.tw/bookDetail.jsp?id=373923"
+      }
+    ]
   },
   {
     "date": "2026-11-07",
