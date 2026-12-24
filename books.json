@@ -36,6 +36,10 @@
       {
         "label": "國家圖書館HyRead｜館藏及試閱",
         "url": "https://ncl.ebook.hyread.com.tw/bookDetail.jsp?id=144011"
+      },
+      {
+        "label": "臺北市立圖書館 HyRead｜電子借閱（依登入後顯示）",
+        "url": "https://tpml.ebook.hyread.com.tw/bookDetail.jsp?id=144011"
       }
     ]
   },
