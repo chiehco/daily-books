@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "你的臉屬於我們：一家神祕新創公司終結隱私之路",
+    "author": "卡希米爾・希爾（Kashmir Hill）著；葉家興譯",
+    "publisher": "寶鼎出版",
+    "year": 2025,
+    "isbn": "9786267641378",
+    "category": "AI",
+    "summary": "以Clearview AI調查報導為主線，理解人臉辨識的發展、資料倫理、誤判風險、公共安全與隱私權的取捨。",
+    "article": "2025年4月出版，平裝416頁，定價480元。敘事型非虛構，適合高中及成人，閱讀難度中等至中高，不需要程式設計先備知識。適合高中館藏、資訊科技、公民與媒體素養跨科閱讀、校園個資保護議題。HyRead適性閱讀分級673（十一年級）。2026-12-25公開商品頁查核：金石堂庫存大於10本、432元；三民庫存3本、432元；天瓏庫存1本、408元；讀冊訂購後進貨、422元。個別通路供應有限，但仍有充足庫存的通路，未見整體供應縮減或絕版證據，列一般採購。HyRead仍列流式EPUB電子書360元、電子ISBN 9786267641538，附試閱；讀冊亦有章節試閱。未查得新版。",
+    "priority": "一般採購",
+    "stock_checked": true,
+    "review_level": "2026-12-25查閱公開商品頁，紙本ISBN經出版社、三民、天瓏及HyRead交叉核對；電子ISBN經HyRead及中正大學電子館藏核對。實際出貨、出版社倉庫存量、國圖正式書目及個人與校內館藏未核實。",
+    "sources": [
+      {
+        "label": "日月文化｜官方書介與目錄",
+        "url": "https://www.heliopolis.com.tw/ez/5285"
+      },
+      {
+        "label": "金石堂｜紙本",
+        "url": "https://www.kingstone.com.tw/basic/2015410340781/"
+      },
+      {
+        "label": "三民｜紙本與書摘",
+        "url": "https://www.sanmin.com.tw/product/index/014163618"
+      },
+      {
+        "label": "天瓏｜紙本",
+        "url": "https://www.tenlong.com.tw/products/9786267641378"
+      },
+      {
+        "label": "讀冊｜紙本詢購與章節試閱",
+        "url": "https://www.taaze.tw/products/11101062097.html"
+      },
+      {
+        "label": "HyRead｜電子書與試閱",
+        "url": "https://ebook.hyread.com.tw/bookDetail.jsp?id=444277"
+      },
+      {
+        "label": "中正大學｜電子館藏書目",
+        "url": "https://ccu.ebook.hyread.com.tw/bookDetail.jsp?id=444277"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "億萬年尺度的臺灣：從地質公園追出島嶼身世",
     "author": "林書帆、諶淑婷、陳泳翰、邱彥瑜、莊瑞琳、王梵、雷翔宇（許震唐、黃世澤攝影）",
