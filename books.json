@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "日常菇事：一個真菌學家的自然微觀書寫",
+    "author": "顧曉哲",
+    "publisher": "積木文化",
+    "year": 2024,
+    "isbn": "9789864595600",
+    "category": "生物",
+    "summary": "以真菌學家的研究與旅行經驗，串聯真菌生理、食品發酵、臺灣養菇產業、古蹟保存與生物材料。",
+    "article": "2024年1月出版，平裝304頁，定價380元。以科普隨筆和實際案例介紹金針菇與重力、乳酪與真菌馴化、真菌與古文物保存等議題。高中生、成人適讀，國中高年級可選章；難度中等，不需大學先備知識。HyRead適性閱讀分級626（十年級）。適合高中生物、微生物、自主學習、臺灣產業史與跨科館藏。2026-12-26公開頁面：城邦官方書店庫存5本、300元；金石堂342元，購買後進貨；讀冊300元，訂購後進貨；瑞成書局較早公開紀錄缺貨。現貨有限且多家須調貨，建議優先收紙本，尚無正式絕版證據。電子書仍可購買，EPUB ISBN 9789864595594，三民列285元；讀冊提供免費章節試閱。未查得新版。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-26查閱公開商品頁；紙本ISBN由城邦、讀冊與康橋高中館藏書目核對；電子ISBN由三民與HyRead桃園市立圖書館核對。通路公開數量不等同實際倉庫存量，未核實實際出貨、國圖正式書目、個人藏書與校內館藏。",
+    "sources": [
+      {
+        "label": "城邦｜官方書介及紙本",
+        "url": "https://www.cite.com.tw/book?id=98401"
+      },
+      {
+        "label": "金石堂｜紙本",
+        "url": "https://www.kingstone.com.tw/basic/2013790003142/"
+      },
+      {
+        "label": "讀冊｜紙本與章節試閱",
+        "url": "https://www.taaze.tw/products/11101026524.html"
+      },
+      {
+        "label": "瑞成書局｜供應紀錄",
+        "url": "https://theregentstore.com/main.php?fid=04&page_name=product_detail&prod_id=206094"
+      },
+      {
+        "label": "三民｜電子書",
+        "url": "https://www.sanmin.com.tw/product/index/013470087"
+      },
+      {
+        "label": "桃園市立圖書館｜HyRead電子館藏",
+        "url": "https://tycccgov.ebook.hyread.com.tw/bookDetail.jsp?id=361537"
+      },
+      {
+        "label": "康橋高中｜紙本館藏書目",
+        "url": "https://library.kcislk.ntpc.edu.tw/webpac/bookDetail.do?id=87650"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "你的臉屬於我們：一家神祕新創公司終結隱私之路",
     "author": "卡希米爾・希爾（Kashmir Hill）著；葉家興譯",
