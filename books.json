@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "電玩遊戲腳本設計法：塑造遊戲敘事 × 角色 × 關卡破表魅力，美國遊戲設計翹楚實戰經驗傳授",
+    "author": "弗林．迪勒（Flint Dille）、約翰．祖爾．普拉騰（John Zuur Platten）著；陳依萍、摩訶聖StM4H4譯",
+    "publisher": "易博士",
+    "year": 2022,
+    "isbn": "9789864802012",
+    "category": "遊戲設計",
+    "summary": "以遊戲敘事實務介紹世界觀、分支劇情、角色、任務、獎懲與設計文件，將故事轉化為可互動的玩家體驗。",
+    "article": "2022年1月出版，平裝320頁，定價1200元。適合高中高年級、成人及遊戲創作者，閱讀難度中等至中高，無須程式先備知識，但有遊戲經驗較易理解。提供角色、關卡、任務與設計文件範例，適合自主學習、遊戲企劃與文字冒險設計。原作案例有年代背景，宜將重點放在敘事與玩法整合，而非現代技術流程。2026-12-27查閱公開商品頁：城邦庫存5本、948元；三民無庫存須調貨、1080元；金石堂購買後進貨、1080元。讀冊較早紀錄須進貨、840元；天瓏兩個月前紀錄庫存1本、1020元，非即時庫存。建議優先收紙本，尚無正式絕版證據。繁體EPUB ISBN 9789864802081，電子書仍列售，三民840元，花蓮縣文化局HyRead提供部分試閱。未查得新版。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-27查閱城邦、三民、金石堂公開頁面；紙本ISBN由三民與修平科大館藏、HyRead交叉核對，電子ISBN由博客來與HyRead交叉核對。未核實實際出貨、國圖正式書目、個人及校內館藏。",
+    "sources": [
+      {
+        "label": "城邦｜官方書介與紙本",
+        "url": "https://www.cite.com.tw/book?id=90784"
+      },
+      {
+        "label": "三民｜紙本與電子書",
+        "url": "https://www.sanmin.com.tw/product/index/010170571"
+      },
+      {
+        "label": "金石堂｜紙本",
+        "url": "https://www.kingstone.com.tw/basic/2013120612303/?actid=basic_ver"
+      },
+      {
+        "label": "讀冊｜紙本",
+        "url": "https://www.taaze.tw/products/11100972727.html"
+      },
+      {
+        "label": "天瓏｜紙本及內容介紹",
+        "url": "https://www.tenlong.com.tw/products/9789864802012"
+      },
+      {
+        "label": "博客來｜EPUB電子書",
+        "url": "https://www.books.com.tw/products/E050122501?loc=P_0002_031"
+      },
+      {
+        "label": "花蓮縣文化局｜HyRead館藏及試閱",
+        "url": "https://hccc.ebook.hyread.com.tw/bookDetail.jsp?id=281583"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "日常菇事：一個真菌學家的自然微觀書寫",
     "author": "顧曉哲",
