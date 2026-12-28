@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "歷史怎麼改變的，化學知道：歷史、化學放在一起看，事件因果更清楚，文明的演進總受化學元素、反應、新材料左右。",
+    "author": "大宮理著；李貞慧譯",
+    "publisher": "大是文化",
+    "year": 2023,
+    "isbn": "9786267328286",
+    "category": "化學",
+    "summary": "以材料與化學反應串聯世界史，從古代冶金、羅馬建材、顏料到橡膠、塑膠及麻醉技術，理解物質如何影響文明。",
+    "article": "繁體中文初版，2023年8至9月出版，定價540元。國三、高中及成人適讀；三民適性閱讀分級617（九年級）。難度中等，基本國中理化有助理解，無須大學先備知識。適合高中館藏、化學與歷史跨科閱讀、材料科學自主學習。歷史事件並非由單一材料或技術決定，宜搭配歷史資料。2026-12-28查閱：金石堂今日頁面參考庫存1本、426元；博客來今日紙本列售486元、未顯示庫存；三民上月索引庫存2本、426元；TCSB三個月前已售完。建議優先收紙本，尚無正式停售證據。博客來今日EPUB列售367元，EISBN 9786267328354，商品頁有試閱入口；試閱內容未成功開啟。未查得新版。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-28查閱金石堂及博客來當日公開頁面；三民及TCSB較早庫存訊號非即時；紙本ISBN與師大附中館藏及三民交叉核對，電子ISBN據博客來單一來源。未核實出版社倉庫、實際出貨、個人與校內館藏。",
+    "sources": [
+      {
+        "label": "金石堂｜紙本",
+        "url": "https://www.kingstone.com.tw/basic/2013400041212/?actid=basic_ver&lid=book_class3_eda"
+      },
+      {
+        "label": "博客來｜紙本",
+        "url": "https://www.books.com.tw/products/0010965343"
+      },
+      {
+        "label": "三民｜紙本",
+        "url": "https://www.sanmin.com.tw/product/index/012109017"
+      },
+      {
+        "label": "TCSB｜供應紀錄",
+        "url": "https://www.tcsb.com.tw/product/9786267328286"
+      },
+      {
+        "label": "博客來｜電子書與試閱入口",
+        "url": "https://www.books.com.tw/products/E050176567"
+      },
+      {
+        "label": "師大附中｜館藏書目",
+        "url": "https://libnew.hs.ntnu.edu.tw/NewWebpac3/content.cfm?current_page=1&id=M000728956&list_num=10&uuid="
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "電玩遊戲腳本設計法：塑造遊戲敘事 × 角色 × 關卡破表魅力，美國遊戲設計翹楚實戰經驗傳授",
     "author": "弗林．迪勒（Flint Dille）、約翰．祖爾．普拉騰（John Zuur Platten）著；陳依萍、摩訶聖StM4H4譯",
