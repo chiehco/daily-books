@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "圖書館生滅史",
+    "author": "安德魯．佩蒂格里、亞瑟．德韋杜文",
+    "publisher": "時報出版",
+    "year": 2023,
+    "isbn": "9786263745261",
+    "category": "圖書館",
+    "summary": "從古代藏書、修道院、印刷革命、私人收藏到公共圖書館及數位閱讀，追溯知識保存機構如何因科技、政治、宗教與社會需求而興衰轉型。",
+    "article": "陳錦慧譯，2023-11-28出版，初版平裝，通路列496頁，定價680元。原著 The Library: A Fragile History。適合高中有興趣者、成人、圖書館員；閱讀門檻中高，篇幅長、歐洲歷史人物多，但無需圖書資訊學先備知識。適合圖書館史、閱讀推廣、館藏政策及資訊媒介轉型的反思。國圖分類020.9，HyRead閱讀分級629（十年級）。2026-12-31三民庫存2本612元、金石堂參考庫存3本537元、博客來列售612元但庫存未顯示；建議優先收（輕度供應警訊），不能據此判定即將絕版。未查得新版。電子書仍列售，博客來476元，EPUB ISBN 9786263745179；HyRead另列PDF ISBN 9786263745162。三民有公開書摘，中央社有書介，博客來試閱入口未能開啟。",
+    "priority": "建議優先收",
+    "stock_checked": true,
+    "review_level": "2026-12-31查核國圖送存書目、三民、金石堂、博客來、HyRead，紙本ISBN一致；未核實出版社倉庫及正式停售政策、實際出貨、個人及校內館藏。國圖列480頁，通路列496頁，採通路規格。",
+    "sources": [
+      {
+        "label": "國圖｜正式書目",
+        "url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?Pact=view&Pkey=1121017%2A0027"
+      },
+      {
+        "label": "三民｜紙本庫存及試閱",
+        "url": "https://www.sanmin.com.tw/product/index/012605208"
+      },
+      {
+        "label": "金石堂｜紙本庫存",
+        "url": "https://www.kingstone.com.tw/basic/2010200010356/?lid=2comitem_buy"
+      },
+      {
+        "label": "博客來｜紙本",
+        "url": "https://www.books.com.tw/products/0010973357?loc=P_0003_008"
+      },
+      {
+        "label": "HyRead｜電子書",
+        "url": "https://ebook.hyread.com.tw/bookDetail.jsp?id=359706"
+      },
+      {
+        "label": "中央社｜書介",
+        "url": "https://www.cna.com.tw/proj_goodbook/social-science/3817"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "人體：從多種小知識更加瞭解自己的身體！",
     "author": "日本Newton Press",
